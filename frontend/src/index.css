@@ -1,0 +1,56 @@
+/* index.css */
+
+@import "tailwindcss";
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+section {
+  scroll-margin-top: 120px;
+}
+
+
+:root {
+  /* Primary Colors */
+  --color-primary: #111111;
+  --color-accent: #D4AF37;
+  --color-secondary: #1F2937;
+  --color-light: #F5F5F5;
+
+  /* Extra Shades */
+  --color-accent-light: #f6d978;
+  --color-accent-dark: #b89222;
+
+  /* Text Colors */
+  --text-primary: #ffffff;
+  --text-secondary: #9ca3af;
+
+  /* Backgrounds */
+  --bg-dark: #0b0b0b;
+  --bg-card: rgba(255, 255, 255, 0.05);
+
+  /* Borders */
+  --border-light: rgba(255, 255, 255, 0.1);
+
+  /* Shadows */
+  --shadow-gold: 0 10px 40px rgba(212, 175, 55, 0.25);
+
+  /* Radius */
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+
+  /* Transition */
+  --transition-default: all 0.3s ease;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+}
