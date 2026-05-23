@@ -10,7 +10,7 @@ export const contactInfo = [
     id: 1,
     icon: Phone,
     label: "Phone Number",
-    value: "+91 9870719505 / 9096125045",
+    value: "+91 9096125045",
   },
 
   {
